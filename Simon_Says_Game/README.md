@@ -31,3 +31,5 @@ simon-says/
 │── style.css # Game styling
 │── script.js # Game logic
 │── README.md # Documentation
+
+added anything as per your wish
